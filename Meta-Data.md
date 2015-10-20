@@ -1,7 +1,7 @@
 #Sources -Technical Solutions
 ## Azure Data Catalog
-[short video]()
-[Microsoft blog post announcement]
+[short video](https://www.youtube.com/watch?t=18&v=GcAbjWOpcNg)
+[Microsoft blog post announcement](http://blogs.technet.com/b/machinelearning/archive/2015/07/09/announcing-the-public-preview-of-azure-data-catalog.aspx)
 
 [Intro article](http://www.jamesserra.com/archive/2015/07/microsoft-azure-data-catalog/)
 
