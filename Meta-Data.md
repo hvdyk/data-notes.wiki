@@ -23,7 +23,7 @@ Microsoft Azure Data Catalog, which is an enterprise metadata catalog / portal f
 
 `The Azure Data Catalog is an evolution of the existing Data Catalog that today ships as a feature of Power BI for Office 365.  Soon the two catalogs will merge into a single service.  The exact timings and details for how the Azure Data Catalog might integrate into the Power BI service and Power BI Designer is still to be decided.`
 
-[Business Data Catalog](https://msdn.microsoft.com/en-us/library/office/ms563661(v=office.12).aspx)
+##[Business Data Catalog in Office SharePoint Server](https://msdn.microsoft.com/en-us/library/office/ms563661(v=office.12).aspx)
 
 `Business Data Catalog is a new business integration feature in Microsoft Office SharePoint Server 2007. It is a shared service and it enables Office SharePoint Server 2007 to surface business data from back-end server applications without any coding. Business Data Catalog bridges the gap between the portal site and your business applications and enables you to bring in key data from various business applications to Office SharePoint Server 2007 lists, Web Parts, search, user profiles, and custom applications.`
 
