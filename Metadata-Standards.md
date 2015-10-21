@@ -1,6 +1,22 @@
 ##Links
 
-[List of ](http://www.dcc.ac.uk/resources/metadata-standards/list?page=1)
+https://en.wikipedia.org/wiki/Metadata
+
+https://en.wikipedia.org/wiki/Metamodeling
+
+https://en.wikipedia.org/wiki/Metadata_modeling
+
+##Product
+
+https://en.wikipedia.org/wiki/Metadata_registry
+
+https://en.wikipedia.org/wiki/Metadata_repository
+
+##List of
+
+(https://en.wikipedia.org/wiki/Metadata_standards)
+
+(http://www.dcc.ac.uk/resources/metadata-standards/list?page=1)
 
 DCAT - Data Catalog Vocabulary By using DCAT to describe datasets in data catalogs, publishers increase discoverability and enable applications easily to consume metadata from multiple catalogs. It further enables decentralized publishing of catalogs and facilitates federated dataset search across sites. Aggregated DCAT metadata can serve as a manifest file to facilitate digital preservation. 
 
