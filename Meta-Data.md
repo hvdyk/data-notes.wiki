@@ -1,4 +1,6 @@
 #Sources -Technical Solutions
+## Metadata Standards
+
 ## Azure Data Catalog
 [short video](https://www.youtube.com/watch?t=18&v=GcAbjWOpcNg)
 
@@ -70,6 +72,14 @@ You can find the BdcMetadata.XSD file in the \Bin directory of your Office Share
 
 [Moss SDK] (http://www.microsoft.com/downloads/details.aspx?FamilyId=6D94E307-67D9-41AC-B2D6-0074D6286FA9&displaylang=en)
 
+##Data Catalog in PowerBI
 
+Publishing Shared Queries in the Data Catalog
+
+As you learned earlier, Power Query is Microsoft's new SSBI tool for extracting and transforming data. Power Query is especially powerful in the cloud because it allows you to shape the data as you are pulling it into the Power BI service. For example, you can write powerful expressions in Power Query to generate calculated columns from existing columns. You can merge columns and append rows from multiple data sources into a single table. If you are working with a table in which you do not like the layout of rows and columns, you can perform a table operation such as transpose, pivot or unpivot.
+
+Once you have created a query with Power Query, you can then published it into a shared repository in Power BI known as the Data Catalog. The Data Catalog fosters collaboration because it allows business users with Power Query skills to share their efforts with less technical users. Microsoft has coined the term Data Steward to describe an individual who uses Power Query to create shared queries for other users. Once a Data Steward has created a set of queries, less-technical business users can discover them in the Data Catalog through search and use them to create dashboards and reports.
+
+One critical aspect of a BI project is validating that the underlying data is reliable and trustworthy. After all, a BI report is only as accurate as the data used to create it. Therefore, a BI project should include some form of governance that is used to validate the data that will be used to create dashboards and reports. To this end, Power BI supports the idea of certifying a shared query that's been added to the Data Catalog. By publishing a certified query, a Data Steward is vouching that it will return data that is trustworthy and reliable. By using certified queries, a company can enforce a governance policy on the underlying data while still embracing the main tenants of SSBI.
 
 
