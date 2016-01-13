@@ -1,1 +1,2 @@
-Welcome to the data-notes wiki!
+# Notes: Enterprise Dimensional Data Synchronization and Governance
+> Any comments are welcome.
