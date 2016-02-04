@@ -3,4 +3,4 @@
 
 # The Integration Characteristic Meta-Model
 > An meta model that define the integration characteristic of systems to allow for an informed decision on the intergration route to follow.
-> Summary 
+> > Summary 
